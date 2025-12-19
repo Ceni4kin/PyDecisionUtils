@@ -1,7 +1,7 @@
 # Спеціальні мови програмування — Розрахункова робота
 
 ## Тема: PyDecisionUtils — Python пакет для підтримки прийняття рішень в умовах невизначеності  
-## Студент: Арсеній Беднарчук
+## Студент: Арсеній Беднарчук, Маркевич Остап.
 
 ## Overview
 
@@ -47,3 +47,4 @@ cd PyDecisionUtils
 python -m venv venv
 venv\Scripts\activate \
 pip install -r requirements.txt
+
